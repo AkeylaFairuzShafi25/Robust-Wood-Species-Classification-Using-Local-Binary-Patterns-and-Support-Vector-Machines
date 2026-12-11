@@ -23,6 +23,8 @@ st.markdown("""<style>
 .card .t{font-size:.9rem;color:#6b5b4b}.card .v{font-size:2.1rem;font-weight:800;color:@B@}.card .n{font-size:.85rem;color:#6b5b4b}
 h2{color:@B@!important;border-bottom:4px solid @T@;padding-bottom:4px;margin-top:34px!important}
 .step{background:#fff;border-radius:14px;padding:14px;text-align:center;box-shadow:0 3px 10px #0002}
+.stApp,.stApp p,.stApp li,.stApp label,.stApp [data-testid=stMetricValue],.stApp [data-testid=stMetricLabel],.stApp [data-testid=stCaptionContainer]{color:@B@}
+.stApp .hero h1{color:#fff!important}.stApp .hero p{color:#F5E6CC!important}
 </style>""".replace("@C@", CREAM).replace("@B@", BROWN).replace("@M@", MID).replace("@T@", TAN), unsafe_allow_html=True)
 
 
