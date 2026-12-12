@@ -12,6 +12,7 @@ BROWN, MID, TAN, CREAM, GREEN, GOLD, RED = "#4A2C17", "#8B5A2B", "#D2A679", "#FB
 
 # ---- Ubah sesuai kebutuhan ----
 CLASS_NAMES = {str(i): f"Kelas {i}" for i in range(1, 13)}   # ganti dengan nama jenis kayu
+DATASET_CREDIT =
 # --------------------------------
 
 st.markdown("""<style>
