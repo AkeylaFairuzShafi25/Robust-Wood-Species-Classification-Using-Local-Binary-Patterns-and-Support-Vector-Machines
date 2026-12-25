@@ -1,0 +1,23 @@
+# Dataset (simpan di Google Drive bersama, JANGAN di-commit)
+data/*
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Artefak model besar
+*.joblib
+*.pkl

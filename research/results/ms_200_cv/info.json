@@ -1,0 +1,47 @@
+{
+  "args": {
+    "grid": [
+      1,
+      1
+    ],
+    "scales": [
+      "8,1",
+      "16,2",
+      "24,3"
+    ],
+    "tune": false,
+    "name": "ms_200_cv",
+    "dataset": null,
+    "img_size": 200,
+    "cv": true,
+    "presmooth": 0.0,
+    "augment": false,
+    "n_aug": 2
+  },
+  "img_size": [
+    200,
+    200
+  ],
+  "scales": [
+    [
+      8,
+      1
+    ],
+    [
+      16,
+      2
+    ],
+    [
+      24,
+      3
+    ]
+  ],
+  "n_train": 5708,
+  "n_test": 2835,
+  "cv_f1_macro": [
+    0.7842307976049453,
+    0.009995777228330309
+  ],
+  "test_accuracy": 0.7446208112874779,
+  "test_f1_macro": 0.708624594211314
+}
