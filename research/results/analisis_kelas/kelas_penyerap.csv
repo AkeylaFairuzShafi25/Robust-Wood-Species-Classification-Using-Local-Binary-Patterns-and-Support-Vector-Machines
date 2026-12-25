@@ -1,0 +1,13 @@
+model,kondisi,kelas_terbanyak_diprediksi,persen_prediksi,jumlah_kelas_berbeda_diprediksi
+A: bersih,Original,1,18.3,12
+A: bersih,Brightness -30%,3,20.1,12
+A: bersih,Contrast -30%,3,19.3,12
+A: bersih,Gaussian Blur 3x3,6,39.5,11
+A: bersih,Gaussian Noise 10,6,95.0,8
+A: bersih,Resolution 64x64,6,65.6,9
+B: augmentasi,Original,1,19.5,12
+B: augmentasi,Brightness -30%,3,20.1,12
+B: augmentasi,Contrast -30%,3,19.8,12
+B: augmentasi,Gaussian Blur 3x3,1,18.9,12
+B: augmentasi,Gaussian Noise 10,11,21.8,12
+B: augmentasi,Resolution 64x64,1,22.1,12

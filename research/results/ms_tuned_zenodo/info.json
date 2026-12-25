@@ -1,0 +1,44 @@
+{
+  "args": {
+    "grid": [
+      1,
+      1
+    ],
+    "scales": [
+      "8,1",
+      "16,2",
+      "24,3"
+    ],
+    "tune": true,
+    "name": "ms_tuned_zenodo",
+    "dataset": null,
+    "img_size": null,
+    "cv": false,
+    "presmooth": 0.0,
+    "augment": false,
+    "n_aug": 2
+  },
+  "img_size": [
+    128,
+    128
+  ],
+  "scales": [
+    [
+      8,
+      1
+    ],
+    [
+      16,
+      2
+    ],
+    [
+      24,
+      3
+    ]
+  ],
+  "n_train": 5708,
+  "n_test": 2835,
+  "cv_f1_macro": null,
+  "test_accuracy": 0.7791887125220458,
+  "test_f1_macro": 0.7566410843041717
+}

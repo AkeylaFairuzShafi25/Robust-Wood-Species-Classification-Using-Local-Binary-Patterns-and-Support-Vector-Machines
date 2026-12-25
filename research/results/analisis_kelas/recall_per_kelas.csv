@@ -1,0 +1,145 @@
+model,kondisi,kelas,recall
+A: bersih,Original,1,0.8865096359743041
+A: bersih,Original,2,0.59375
+A: bersih,Original,3,0.7893700787401575
+A: bersih,Original,4,0.81
+A: bersih,Original,5,0.7025862068965517
+A: bersih,Original,6,0.7546296296296297
+A: bersih,Original,7,0.6907894736842105
+A: bersih,Original,8,0.5833333333333334
+A: bersih,Original,9,0.6388888888888888
+A: bersih,Original,10,0.7045454545454546
+A: bersih,Original,11,0.8659420289855072
+A: bersih,Original,12,0.8134920634920635
+A: bersih,Brightness -30%,1,0.5160599571734475
+A: bersih,Brightness -30%,2,0.3229166666666667
+A: bersih,Brightness -30%,3,0.6968503937007874
+A: bersih,Brightness -30%,4,0.57
+A: bersih,Brightness -30%,5,0.41810344827586204
+A: bersih,Brightness -30%,6,0.7777777777777778
+A: bersih,Brightness -30%,7,0.6644736842105263
+A: bersih,Brightness -30%,8,0.2777777777777778
+A: bersih,Brightness -30%,9,0.5092592592592593
+A: bersih,Brightness -30%,10,0.5227272727272727
+A: bersih,Brightness -30%,11,0.5615942028985508
+A: bersih,Brightness -30%,12,0.44841269841269843
+A: bersih,Contrast -30%,1,0.5374732334047109
+A: bersih,Contrast -30%,2,0.3125
+A: bersih,Contrast -30%,3,0.6751968503937008
+A: bersih,Contrast -30%,4,0.555
+A: bersih,Contrast -30%,5,0.41379310344827586
+A: bersih,Contrast -30%,6,0.7638888888888888
+A: bersih,Contrast -30%,7,0.631578947368421
+A: bersih,Contrast -30%,8,0.28703703703703703
+A: bersih,Contrast -30%,9,0.49074074074074076
+A: bersih,Contrast -30%,10,0.5
+A: bersih,Contrast -30%,11,0.532608695652174
+A: bersih,Contrast -30%,12,0.46825396825396826
+A: bersih,Gaussian Blur 3x3,1,0.5310492505353319
+A: bersih,Gaussian Blur 3x3,2,0.19791666666666666
+A: bersih,Gaussian Blur 3x3,3,0.48031496062992124
+A: bersih,Gaussian Blur 3x3,4,0.215
+A: bersih,Gaussian Blur 3x3,5,0.2801724137931034
+A: bersih,Gaussian Blur 3x3,6,0.8379629629629629
+A: bersih,Gaussian Blur 3x3,7,0.16447368421052633
+A: bersih,Gaussian Blur 3x3,8,0.009259259259259259
+A: bersih,Gaussian Blur 3x3,9,0.0
+A: bersih,Gaussian Blur 3x3,10,0.004545454545454545
+A: bersih,Gaussian Blur 3x3,11,0.0036231884057971015
+A: bersih,Gaussian Blur 3x3,12,0.23809523809523808
+A: bersih,Gaussian Noise 10,1,0.0
+A: bersih,Gaussian Noise 10,2,0.010416666666666666
+A: bersih,Gaussian Noise 10,3,0.10039370078740158
+A: bersih,Gaussian Noise 10,4,0.0
+A: bersih,Gaussian Noise 10,5,0.0
+A: bersih,Gaussian Noise 10,6,1.0
+A: bersih,Gaussian Noise 10,7,0.0
+A: bersih,Gaussian Noise 10,8,0.0
+A: bersih,Gaussian Noise 10,9,0.0
+A: bersih,Gaussian Noise 10,10,0.013636363636363636
+A: bersih,Gaussian Noise 10,11,0.0
+A: bersih,Gaussian Noise 10,12,0.0
+A: bersih,Resolution 64x64,1,0.2698072805139186
+A: bersih,Resolution 64x64,2,0.11458333333333333
+A: bersih,Resolution 64x64,3,0.2933070866141732
+A: bersih,Resolution 64x64,4,0.285
+A: bersih,Resolution 64x64,5,0.14655172413793102
+A: bersih,Resolution 64x64,6,0.9351851851851852
+A: bersih,Resolution 64x64,7,0.02631578947368421
+A: bersih,Resolution 64x64,8,0.0
+A: bersih,Resolution 64x64,9,0.0
+A: bersih,Resolution 64x64,10,0.0
+A: bersih,Resolution 64x64,11,0.050724637681159424
+A: bersih,Resolution 64x64,12,0.06349206349206349
+B: augmentasi,Original,1,0.8693790149892934
+B: augmentasi,Original,2,0.4375
+B: augmentasi,Original,3,0.781496062992126
+B: augmentasi,Original,4,0.795
+B: augmentasi,Original,5,0.6982758620689655
+B: augmentasi,Original,6,0.7083333333333334
+B: augmentasi,Original,7,0.6447368421052632
+B: augmentasi,Original,8,0.5925925925925926
+B: augmentasi,Original,9,0.5833333333333334
+B: augmentasi,Original,10,0.7090909090909091
+B: augmentasi,Original,11,0.8623188405797102
+B: augmentasi,Original,12,0.7619047619047619
+B: augmentasi,Brightness -30%,1,0.6445396145610278
+B: augmentasi,Brightness -30%,2,0.34375
+B: augmentasi,Brightness -30%,3,0.75
+B: augmentasi,Brightness -30%,4,0.7
+B: augmentasi,Brightness -30%,5,0.5043103448275862
+B: augmentasi,Brightness -30%,6,0.6620370370370371
+B: augmentasi,Brightness -30%,7,0.8092105263157895
+B: augmentasi,Brightness -30%,8,0.3148148148148148
+B: augmentasi,Brightness -30%,9,0.7037037037037037
+B: augmentasi,Brightness -30%,10,0.6363636363636364
+B: augmentasi,Brightness -30%,11,0.8188405797101449
+B: augmentasi,Brightness -30%,12,0.6626984126984127
+B: augmentasi,Contrast -30%,1,0.6552462526766595
+B: augmentasi,Contrast -30%,2,0.2916666666666667
+B: augmentasi,Contrast -30%,3,0.7421259842519685
+B: augmentasi,Contrast -30%,4,0.69
+B: augmentasi,Contrast -30%,5,0.5172413793103449
+B: augmentasi,Contrast -30%,6,0.7037037037037037
+B: augmentasi,Contrast -30%,7,0.756578947368421
+B: augmentasi,Contrast -30%,8,0.2962962962962963
+B: augmentasi,Contrast -30%,9,0.7314814814814815
+B: augmentasi,Contrast -30%,10,0.5954545454545455
+B: augmentasi,Contrast -30%,11,0.7971014492753623
+B: augmentasi,Contrast -30%,12,0.5952380952380952
+B: augmentasi,Gaussian Blur 3x3,1,0.8351177730192719
+B: augmentasi,Gaussian Blur 3x3,2,0.23958333333333334
+B: augmentasi,Gaussian Blur 3x3,3,0.7598425196850394
+B: augmentasi,Gaussian Blur 3x3,4,0.76
+B: augmentasi,Gaussian Blur 3x3,5,0.6336206896551724
+B: augmentasi,Gaussian Blur 3x3,6,0.7592592592592593
+B: augmentasi,Gaussian Blur 3x3,7,0.5855263157894737
+B: augmentasi,Gaussian Blur 3x3,8,0.5092592592592593
+B: augmentasi,Gaussian Blur 3x3,9,0.3611111111111111
+B: augmentasi,Gaussian Blur 3x3,10,0.7318181818181818
+B: augmentasi,Gaussian Blur 3x3,11,0.7608695652173914
+B: augmentasi,Gaussian Blur 3x3,12,0.7896825396825397
+B: augmentasi,Gaussian Noise 10,1,0.4475374732334047
+B: augmentasi,Gaussian Noise 10,2,0.020833333333333332
+B: augmentasi,Gaussian Noise 10,3,0.5295275590551181
+B: augmentasi,Gaussian Noise 10,4,0.425
+B: augmentasi,Gaussian Noise 10,5,0.5818965517241379
+B: augmentasi,Gaussian Noise 10,6,0.1574074074074074
+B: augmentasi,Gaussian Noise 10,7,0.6381578947368421
+B: augmentasi,Gaussian Noise 10,8,0.21296296296296297
+B: augmentasi,Gaussian Noise 10,9,0.2037037037037037
+B: augmentasi,Gaussian Noise 10,10,0.36818181818181817
+B: augmentasi,Gaussian Noise 10,11,0.644927536231884
+B: augmentasi,Gaussian Noise 10,12,0.3492063492063492
+B: augmentasi,Resolution 64x64,1,0.854389721627409
+B: augmentasi,Resolution 64x64,2,0.1875
+B: augmentasi,Resolution 64x64,3,0.6240157480314961
+B: augmentasi,Resolution 64x64,4,0.78
+B: augmentasi,Resolution 64x64,5,0.7887931034482759
+B: augmentasi,Resolution 64x64,6,0.7685185185185185
+B: augmentasi,Resolution 64x64,7,0.5855263157894737
+B: augmentasi,Resolution 64x64,8,0.5370370370370371
+B: augmentasi,Resolution 64x64,9,0.16666666666666666
+B: augmentasi,Resolution 64x64,10,0.5
+B: augmentasi,Resolution 64x64,11,0.8260869565217391
+B: augmentasi,Resolution 64x64,12,0.5238095238095238
